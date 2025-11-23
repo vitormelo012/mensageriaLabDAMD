@@ -1,0 +1,40 @@
+# Dependências
+node_modules/
+package-lock.json
+
+# Bancos de dados (gerados automaticamente)
+services/*/database/*.json
+services/*/database/*_index.json
+
+# Service Registry (gerado automaticamente)
+shared/services-registry.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+
+# Temporários
+*.tmp
+*.temp
